@@ -35,8 +35,8 @@ const (
 func DefaultSources() []SourceDefinition {
 	const munichAttribution = "Landeshauptstadt München – GeodatenService"
 	return []SourceDefinition{
-		{Key: "munich_streets", DisplayName: "Munich official street names", URL: munichStreetURL, License: "dl-de/by-2.0", Attribution: munichAttribution, MinimumRows: 5000, MaximumRows: 10000, MaximumSize: 10 << 20, Parse: parseMunichStreets},
-		{Key: "munich_districts", DisplayName: "Munich official districts", URL: munichDistrictURL, License: "dl-de/by-2.0", Attribution: munichAttribution, MinimumRows: 25, MaximumRows: 40, MaximumSize: 5 << 20, Parse: parseMunichDistricts},
+		{Key: "munich_streets", DisplayName: "Munich official street names", URL: munichStreetURL, License: "dl-de/by-2-0", Attribution: munichAttribution, MinimumRows: 5000, MaximumRows: 10000, MaximumSize: 10 << 20, Parse: parseMunichStreets},
+		{Key: "munich_districts", DisplayName: "Munich official districts", URL: munichDistrictURL, License: "dl-de/by-2-0", Attribution: munichAttribution, MinimumRows: 25, MaximumRows: 40, MaximumSize: 5 << 20, Parse: parseMunichDistricts},
 		{Key: "geonames_munich", DisplayName: "GeoNames Munich places", URL: geoNamesURL, License: "CC BY 4.0", Attribution: "GeoNames", MinimumRows: 150, MaximumRows: 500, MaximumSize: 20 << 20, Parse: parseGeoNames},
 		osmSource("osm_places", "OpenStreetMap Munich places", `[out:json][timeout:90];area[boundary=administrative]["de:amtlicher_gemeindeschluessel"~"^(09162000|09184)"]->.a;(nwr(area.a)[place~"^(city|town|village|suburb|quarter|neighbourhood|hamlet|locality|square)$"][name];);out tags;`, 100, 10000),
 		osmSource("osm_transit", "OpenStreetMap Munich transit", `[out:json][timeout:90];area[boundary=administrative]["de:amtlicher_gemeindeschluessel"~"^(09162000|09184)"]->.a;(nwr(area.a)[railway~"^(station|halt|tram_stop|subway_entrance)$"][name];nwr(area.a)[public_transport~"^(station|stop_position|platform)$"][name];);out tags;`, 100, 20000),

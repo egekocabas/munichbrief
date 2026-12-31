@@ -35,9 +35,7 @@ type legalPage struct {
 // These are content dates, never the request time or application build date.
 func informationPageUpdatedAt(page string) time.Time {
 	switch page {
-	case "about":
-		return time.Date(2026, time.October, 2, 0, 0, 0, 0, time.UTC)
-	case "contact", "privacy":
+	case "about", "contact", "privacy":
 		return time.Date(2026, time.December, 31, 0, 0, 0, 0, time.UTC)
 	case "impressum":
 		return time.Date(2026, time.September, 15, 0, 0, 0, 0, time.UTC)

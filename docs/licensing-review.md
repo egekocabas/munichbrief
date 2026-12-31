@@ -26,6 +26,20 @@ attribution appears on the website's About page.
 A model tag can change. The inventory records exact reviewed artefacts, and
 public references are not a live list of models selected by a deployment.
 
+## Qwen manifest history
+
+On 2026-12-31 we verified both replacement Ollama manifests against the
+[Qwen licence](../LICENSES/qwen35-apache-2-0.txt) they reference. The inventory
+records the new digests. Earlier digests remain here for comparison.
+
+| Ollama tag | Previous manifest SHA-256 |
+| --- | --- |
+| `qwen3.5:4b-q8_0` | `8722f47c2791e6554c3244d2444b433c6241eed92d2093b53ef105626a6dcb36` |
+| `qwen3.5:4b` | `2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd` |
+
+If the installed digest differs, `/admin/licenses` shows both values. Check the
+exact artefact and its terms before updating the inventory again.
+
 ## How the inventory stays current
 
 The [licence script](../scripts/licenses.mjs) verifies dependency coverage,

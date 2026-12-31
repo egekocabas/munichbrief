@@ -14,6 +14,7 @@ import (
 	"unicode/utf8"
 
 	langregistry "github.com/egekocabas/munichbrief/internal/languages"
+	"github.com/egekocabas/munichbrief/internal/munichmap"
 	"github.com/egekocabas/munichbrief/internal/store"
 )
 
@@ -377,7 +378,14 @@ func (s *Server) about(response http.ResponseWriter, request *http.Request) {
 	}
 	base.DocumentModifiedDate = informationPageUpdatedAt("about").Format(time.DateOnly)
 	base.StructuredData = structuredPageData(base, "AboutPage")
-	data := aboutPage{basePage: base, UpdatedLabel: s.formatIncidentDate(language, informationPageUpdatedAt("about"))}
+	data := aboutPage{
+		basePage:     base,
+		UpdatedLabel: s.formatIncidentDate(language, informationPageUpdatedAt("about")),
+		StreetURL:    "https://opendata.muenchen.de/dataset/erlaeuterung_strassennamen",
+		DistrictURL:  munichmap.SourceURL,
+		LicenseURL:   munichmap.LicenseURL,
+		Attribution:  munichmap.Attribution,
+	}
 	if s.scope(request).PublicOnly && wantsMarkdown(request.Header.Get("Accept")) {
 		s.prepareMarkdown(response, base)
 		s.renderAboutMarkdown(response, data)
@@ -779,7 +787,8 @@ type detailPage struct {
 
 type aboutPage struct {
 	basePage
-	UpdatedLabel string
+	UpdatedLabel                                    string
+	StreetURL, DistrictURL, LicenseURL, Attribution string
 }
 
 func (s *Server) preferredLanguage(request *http.Request) string {

@@ -470,7 +470,9 @@ func (s *Server) renderAboutMarkdown(response http.ResponseWriter, data aboutPag
 		if section.title == "PrivacyDataHandling" {
 			fmt.Fprintf(&builder, "\n[%s](/%s/privacy)\n", s.localization.Text(data.Lang, "PrivacyTitle"), data.Lang)
 			fmt.Fprintf(&builder, "\n### %s\n\n", markdownText(s.localization.Text(data.Lang, "SourceMetadata")))
-			builder.WriteString("- [Landeshauptstadt München – GeodatenService](https://opendata.muenchen.de/) (dl-de/by-2.0)\n- [GeoNames](https://www.geonames.org/) (CC BY 4.0)\n- [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL 1.0)\n")
+			fmt.Fprintf(&builder, "- %s · [Informationen zu Straßennamen](%s) · [Stadtbezirke](%s) ([dl-de/by-2-0](%s))\n", data.Attribution, data.StreetURL, data.DistrictURL, data.LicenseURL)
+			builder.WriteString("- [GeoNames](https://www.geonames.org/) (CC BY 4.0)\n- [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL 1.0)\n")
+			fmt.Fprintf(&builder, "\n%s\n", markdownText(s.localization.Text(data.Lang, "LicensesDataChanges")))
 		}
 	}
 	_, _ = io.WriteString(response, builder.String())
