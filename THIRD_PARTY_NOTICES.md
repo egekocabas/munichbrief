@@ -194,7 +194,7 @@ Preserve bundled copyright, licence and third-party notices when redistributing.
 
 Preserve bundled copyright, licence and third-party notices when redistributing. See the full notices for file-specific terms.
 
-## Go runtime and standard library — go1.26.12 / container go1.27.2
+## Go runtime and standard library — go1.26.12 / container go1.27.3
 
 - Source: [upstream](https://go.dev)
 - Licence: BSD-3-Clause
