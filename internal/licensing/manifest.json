@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-10-13",
+  "reviewed_at": "2026-12-31",
   "components": [
     {
       "id": "munichbrief",
@@ -78,7 +78,7 @@
     {
       "id": "go-2",
       "name": "github.com/nicksnyder/go-i18n/v2",
-      "version": "v2.6.1",
+      "version": "v2.7.0",
       "source": "https://github.com/nicksnyder/go-i18n/v2",
       "license": "MIT",
       "notices": [
@@ -91,7 +91,7 @@
       ],
       "public": true,
       "conditions": "Preserve bundled copyright, licence and third-party notices when redistributing. See the full notices for file-specific terms.",
-      "reviewed_at": "2026-09-14",
+      "reviewed_at": "2026-12-31",
       "review_status": "reviewed",
       "module": "github.com/nicksnyder/go-i18n/v2",
       "files": []
@@ -120,7 +120,7 @@
     {
       "id": "go-4",
       "name": "golang.org/x/image",
-      "version": "v0.47.0",
+      "version": "v0.48.0",
       "source": "https://golang.org/x/image",
       "license": "BSD-3-Clause",
       "notices": [
@@ -134,7 +134,7 @@
       ],
       "public": true,
       "conditions": "Preserve bundled copyright, licence and third-party notices when redistributing. See the full notices for file-specific terms.",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-12-31",
       "review_status": "reviewed",
       "module": "golang.org/x/image",
       "files": []
@@ -142,7 +142,7 @@
     {
       "id": "go-5",
       "name": "golang.org/x/net",
-      "version": "v0.61.0",
+      "version": "v0.64.0",
       "source": "https://golang.org/x/net",
       "license": "BSD-3-Clause",
       "notices": [
@@ -156,7 +156,7 @@
       ],
       "public": true,
       "conditions": "Preserve bundled copyright, licence and third-party notices when redistributing. See the full notices for file-specific terms.",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-12-31",
       "review_status": "reviewed",
       "module": "golang.org/x/net",
       "files": []
@@ -164,7 +164,7 @@
     {
       "id": "go-6",
       "name": "golang.org/x/text",
-      "version": "v0.43.0",
+      "version": "v0.44.0",
       "source": "https://golang.org/x/text",
       "license": "BSD-3-Clause",
       "notices": [
@@ -178,7 +178,7 @@
       ],
       "public": true,
       "conditions": "Preserve bundled copyright, licence and third-party notices when redistributing. See the full notices for file-specific terms.",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-12-31",
       "review_status": "reviewed",
       "module": "golang.org/x/text",
       "files": []
@@ -186,7 +186,7 @@
     {
       "id": "go-7",
       "name": "modernc.org/sqlite",
-      "version": "v1.60.1",
+      "version": "v1.62.0",
       "source": "https://modernc.org/sqlite",
       "license": "BSD-3-Clause AND blessing AND MIT",
       "notices": [
@@ -201,7 +201,7 @@
       ],
       "public": true,
       "conditions": "Preserve bundled copyright, licence and third-party notices when redistributing. See the full notices for file-specific terms.",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-12-31",
       "review_status": "reviewed",
       "module": "modernc.org/sqlite",
       "files": []
@@ -209,7 +209,7 @@
     {
       "id": "go-8",
       "name": "github.com/dustin/go-humanize",
-      "version": "v1.0.1",
+      "version": "v1.1.0",
       "source": "https://github.com/dustin/go-humanize",
       "license": "MIT",
       "notices": [
@@ -222,7 +222,7 @@
       ],
       "public": true,
       "conditions": "Preserve bundled copyright, licence and third-party notices when redistributing. See the full notices for file-specific terms.",
-      "reviewed_at": "2026-09-14",
+      "reviewed_at": "2026-12-31",
       "review_status": "reviewed",
       "module": "github.com/dustin/go-humanize",
       "files": []
@@ -271,7 +271,7 @@
     {
       "id": "go-11",
       "name": "github.com/ncruces/go-strftime",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "source": "https://github.com/ncruces/go-strftime",
       "license": "MIT",
       "notices": [
@@ -283,7 +283,7 @@
       ],
       "public": false,
       "conditions": "Preserve bundled copyright, licence and third-party notices when redistributing. See the full notices for file-specific terms.",
-      "reviewed_at": "2026-09-14",
+      "reviewed_at": "2026-12-31",
       "review_status": "reviewed",
       "module": "github.com/ncruces/go-strftime",
       "files": []
@@ -312,7 +312,7 @@
     {
       "id": "go-13",
       "name": "golang.org/x/sys",
-      "version": "v0.49.0",
+      "version": "v0.50.0",
       "source": "https://golang.org/x/sys",
       "license": "BSD-3-Clause",
       "notices": [
@@ -326,7 +326,7 @@
       ],
       "public": true,
       "conditions": "Preserve bundled copyright, licence and third-party notices when redistributing. See the full notices for file-specific terms.",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-12-31",
       "review_status": "reviewed",
       "module": "golang.org/x/sys",
       "files": []
@@ -334,7 +334,7 @@
     {
       "id": "go-14",
       "name": "modernc.org/libc",
-      "version": "v1.77.1",
+      "version": "v1.80.1",
       "source": "https://modernc.org/libc",
       "license": "BSD-3-Clause AND LicenseRef-libc-third-party",
       "notices": [
@@ -348,7 +348,7 @@
       ],
       "public": true,
       "conditions": "Preserve bundled copyright, licence and third-party notices when redistributing. See the full notices for file-specific terms.",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-12-31",
       "review_status": "reviewed",
       "module": "modernc.org/libc",
       "files": []
@@ -400,7 +400,7 @@
     {
       "id": "go-runtime",
       "name": "Go runtime and standard library",
-      "version": "go1.26.9 / container go1.27.2",
+      "version": "go1.26.12 / container go1.27.2",
       "source": "https://go.dev",
       "license": "BSD-3-Clause",
       "notices": [
@@ -414,7 +414,7 @@
       ],
       "public": true,
       "conditions": "Runtime notices are included for compiled Go code. Build verification checks the actual container toolchain licence. Includes the standard library’s vendored golang.org/x packages under the Go BSD licence and patent grant. Compiler-only dependencies and optional BoringCrypto are not linked into the supported CGO-disabled builds.",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-12-31",
       "review_status": "reviewed",
       "files": []
     },
@@ -533,7 +533,7 @@
     {
       "id": "go-fonts",
       "name": "Go fonts",
-      "version": "v0.47.0",
+      "version": "v0.48.0",
       "source": "https://go.dev/blog/go-fonts",
       "license": "BSD-3-Clause",
       "notices": [
@@ -547,7 +547,7 @@
       ],
       "public": true,
       "conditions": "Fonts designed by Bigelow & Holmes; Copyright 2016 Bigelow & Holmes Inc. Used in server-rendered social images.",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-12-31",
       "review_status": "reviewed",
       "files": []
     },
@@ -1294,7 +1294,7 @@
       "id": "go-2-0",
       "file": "LICENSES/go-2-0.txt",
       "sha256": "8fb3aead091abd1579670cd4d805c7923b66ee97b771148f4ef928a65c259328",
-      "source": "https://pkg.go.dev/github.com/nicksnyder/go-i18n/v2@v2.6.1?tab=licenses"
+      "source": "https://pkg.go.dev/github.com/nicksnyder/go-i18n/v2@v2.7.0?tab=licenses"
     },
     {
       "id": "go-3-0",
@@ -1306,31 +1306,31 @@
       "id": "go-4-0",
       "file": "LICENSES/go-4-0.txt",
       "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad",
-      "source": "https://pkg.go.dev/golang.org/x/image@v0.47.0?tab=licenses"
+      "source": "https://pkg.go.dev/golang.org/x/image@v0.48.0?tab=licenses"
     },
     {
       "id": "go-7-0",
       "file": "LICENSES/go-7-0.txt",
       "sha256": "c6fe05491a60ae13bcd223088d2705e36dede24e5587226231d2459ada5c4822",
-      "source": "https://pkg.go.dev/modernc.org/sqlite@v1.60.1?tab=licenses"
+      "source": "https://pkg.go.dev/modernc.org/sqlite@v1.62.0?tab=licenses"
     },
     {
       "id": "go-7-1",
       "file": "LICENSES/go-7-1.txt",
       "sha256": "8438c9c89b849131ead81d5435cb97fcf052df5b0b286dda8a2d4c29e6cb3fd0",
-      "source": "https://pkg.go.dev/modernc.org/sqlite@v1.60.1?tab=licenses"
+      "source": "https://pkg.go.dev/modernc.org/sqlite@v1.62.0?tab=licenses"
     },
     {
       "id": "go-7-2",
       "file": "LICENSES/go-7-2.txt",
       "sha256": "6ce72bbe12d975bd5286e5ab0a064c069693300c47bccbc57bec18485f1621ea",
-      "source": "https://pkg.go.dev/modernc.org/sqlite@v1.60.1?tab=licenses"
+      "source": "https://pkg.go.dev/modernc.org/sqlite@v1.62.0?tab=licenses"
     },
     {
       "id": "go-8-0",
       "file": "LICENSES/go-8-0.txt",
       "sha256": "a973b4498c13eb74baa2a8e5c351426a6826f2fcdd909916dbe53ee2e755fd71",
-      "source": "https://pkg.go.dev/github.com/dustin/go-humanize@v1.0.1?tab=licenses"
+      "source": "https://pkg.go.dev/github.com/dustin/go-humanize@v1.1.0?tab=licenses"
     },
     {
       "id": "go-9-0",
@@ -1348,7 +1348,7 @@
       "id": "go-11-0",
       "file": "LICENSES/go-11-0.txt",
       "sha256": "38ae43959daf953a393a585b2988672cb65a5a541aca0d0be5e72595a0a16883",
-      "source": "https://pkg.go.dev/github.com/ncruces/go-strftime@v1.0.0?tab=licenses"
+      "source": "https://pkg.go.dev/github.com/ncruces/go-strftime@v1.1.0?tab=licenses"
     },
     {
       "id": "go-12-0",
@@ -1360,13 +1360,13 @@
       "id": "go-14-0",
       "file": "LICENSES/go-14-0.txt",
       "sha256": "95ff867eb55a56935fa7492406cfa953fb7c13ca73f4c0a86ae05756b4605600",
-      "source": "https://pkg.go.dev/modernc.org/libc@v1.77.1?tab=licenses"
+      "source": "https://pkg.go.dev/modernc.org/libc@v1.80.1?tab=licenses"
     },
     {
       "id": "go-14-1",
       "file": "LICENSES/go-14-1.txt",
       "sha256": "f597097efe3d97021f89170746bd3a0fb9a8b6fb26b82043ed68a4e0283bee6c",
-      "source": "https://pkg.go.dev/modernc.org/libc@v1.77.1?tab=licenses"
+      "source": "https://pkg.go.dev/modernc.org/libc@v1.80.1?tab=licenses"
     },
     {
       "id": "go-15-0",
@@ -1594,7 +1594,7 @@
       "id": "go-patents",
       "file": "LICENSES/go-patents.txt",
       "sha256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc",
-      "source": "https://go.googlesource.com/text/+/refs/tags/v0.43.0/PATENTS"
+      "source": "https://go.googlesource.com/text/+/refs/tags/v0.44.0/PATENTS"
     },
     {
       "id": "unicode-bidi",
@@ -1606,7 +1606,7 @@
       "id": "go-fonts",
       "file": "LICENSES/go-fonts.txt",
       "sha256": "dc588a7ba9130043b67c2380cc03cc6644ed3557f6d5e8589b96acba1c64e343",
-      "source": "https://go.googlesource.com/image/+/refs/tags/v0.47.0/font/gofont/ttfs/README"
+      "source": "https://go.googlesource.com/image/+/refs/tags/v0.48.0/font/gofont/ttfs/README"
     }
   ],
   "source_archives": [
@@ -1658,8 +1658,8 @@
   "source_hashes": {
     "Dockerfile": "5966bcfee34db6aa56ceb0a9563cb921b14cd2a6f8d1a50c56611b845052132e",
     "LICENSE": "ff01c1c270a6924fcd28aeddef170c7e8054876348bab5a43753954cd3c6de16",
-    "go.mod": "4f41234075b934f6e39e418ba38caecb5f6a153bde9761270eef6b7c4227dba2",
-    "go.sum": "68366b30c4aa0e3ddb6ea329b5b9c613c4f54116c6aac6a91f59fda8f7069466",
+    "go.mod": "a2330e922641e326214704d16beab9981290225324660e5d9b30e74788fcba43",
+    "go.sum": "75c69ac7a938629eda4a3a840c46a318f7f9e2f1f646830bf79b021f28cf6c0d",
     "internal/munichmap/districts.json": "bd9f6968ddc821db5ac5954a4f54ef151636fad36a00c871d89b89337ca66a05",
     "internal/munichmap/source/stadtbezirke.geojson.gz": "30486f4019e6f2c181cef2b30a521d8e4914df552ada0f7122ba6cd3b44edffa",
     "internal/web/fonts/NotoSansDevanagari-VF.ttf": "9ce7b04f60e363d8870e5997744cf85cf69d38a4d7d129d364d92a3b14b461d7",
@@ -1687,5 +1687,5 @@
     "package.json": "e63bc2484cbefc05135aebc09fec7864851eb05884dd6f36d50c116c4667f6ce"
   },
   "container_zoneinfo_sha256": "6b37efcb8709704f10de698641e648c116aba346744eaf7344371af1bbb69353",
-  "credits_updated_at": "2026-10-13"
+  "credits_updated_at": "2026-12-31"
 }

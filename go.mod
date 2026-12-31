@@ -1,6 +1,6 @@
 module github.com/egekocabas/munichbrief
 
-go 1.26.9
+go 1.26.12
 
 require (
 	github.com/BurntSushi/toml v1.6.0
@@ -8,7 +8,7 @@ require (
 	github.com/nicksnyder/go-i18n/v2 v2.7.0
 	github.com/pgavlin/aho-corasick v0.5.1
 	golang.org/x/image v0.48.0
-	golang.org/x/net v0.62.0
+	golang.org/x/net v0.64.0
 	golang.org/x/text v0.44.0
 	modernc.org/sqlite v1.62.0
 )
