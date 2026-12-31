@@ -295,9 +295,10 @@ Apache 2.0: internal inference is permitted. If weights or derivatives are redis
 - Source: [upstream](https://huggingface.co/Unbabel/Tower-Plus-9B)
 - Licence: LicenseRef-Tower-conflict AND LicenseRef-Gemma
 - Included in: separate-inference-server
-- Reviewed: 2026-09-14
+- Reviewed: 2026-12-31
 - [cc-by-nc-sa-4-0](LICENSES/cc-by-nc-sa-4-0.txt)
 - [cc-by-nc-4-0](LICENSES/cc-by-nc-4-0.txt)
+- [gemma-terms-2026-04-01](LICENSES/gemma-terms-2026-04-01.txt)
 - [gemma-terms](LICENSES/gemma-terms.txt)
 
 Upstream metadata says CC BY-NC-SA 4.0 while the model-card body says CC BY-NC 4.0. Gemma 2 base terms also apply. Both declarations restrict commercial use; ShareAlike obligations may apply to adapted weights. Do not treat this conflict as permission. Exact applicable terms and noncommercial eligibility need review.
@@ -307,9 +308,10 @@ Upstream metadata says CC BY-NC-SA 4.0 while the model-card body says CC BY-NC 4
 - Source: [upstream](https://huggingface.co/Unbabel/Tower-Plus-9B)
 - Licence: LicenseRef-Tower-conflict AND LicenseRef-Gemma
 - Included in: separate-inference-server
-- Reviewed: 2026-09-14
+- Reviewed: 2026-12-31
 - [cc-by-nc-sa-4-0](LICENSES/cc-by-nc-sa-4-0.txt)
 - [cc-by-nc-4-0](LICENSES/cc-by-nc-4-0.txt)
+- [gemma-terms-2026-04-01](LICENSES/gemma-terms-2026-04-01.txt)
 - [gemma-terms](LICENSES/gemma-terms.txt)
 
 Upstream metadata says CC BY-NC-SA 4.0 while the model-card body says CC BY-NC 4.0. Gemma 2 base terms also apply. Both declarations restrict commercial use; ShareAlike obligations may apply to adapted weights. Do not treat this conflict as permission. Exact applicable terms and noncommercial eligibility need review.
@@ -319,10 +321,11 @@ Upstream metadata says CC BY-NC-SA 4.0 while the model-card body says CC BY-NC 4
 - Source: [upstream](https://huggingface.co/LLaMAX/LLaMAX3-8B-Alpaca)
 - Licence: MIT AND LicenseRef-Llama-3
 - Included in: separate-inference-server
-- Reviewed: 2026-09-14
+- Reviewed: 2026-12-31
+- [llamax-project-mit](LICENSES/llamax-project-mit.txt)
 - [llama-3](LICENSES/llama-3.txt)
 
-The upstream MIT badge does not replace inherited Meta Llama 3 terms. For a service using this model prominently display “Built with Meta Llama 3”; retain the licence/NOTICE on weight redistribution and comply with the acceptable-use policy. Do not use outputs to improve a different LLM except permitted Llama derivatives. Verify the complete derivation before deployment.
+The model card declares MIT. The MIT notice comes from the linked CONE-MT project repository. The model repository has no separate MIT file. Retain the inherited Meta Llama 3 terms. For a service using this model, prominently display “Built with Meta Llama 3”. Retain the licence and NOTICE on weight redistribution and comply with the acceptable-use policy. Do not use outputs to improve a different LLM except permitted Llama derivatives. Verify the complete derivation before deployment.
 
 ## TowerInstruct 7B v0.2 — Q5_K_M
 
@@ -389,18 +392,19 @@ Apache 2.0: internal inference is permitted. If weights or derivatives are redis
 - Source: [upstream](https://huggingface.co/google/translategemma-4b-it)
 - Licence: LicenseRef-Gemma
 - Included in: separate-inference-server
-- Reviewed: 2026-09-14
+- Reviewed: 2026-12-31
+- [gemma-terms-2026-04-01](LICENSES/gemma-terms-2026-04-01.txt)
 - [gemma-terms](LICENSES/gemma-terms.txt)
 
-Gemma terms and prohibited-use policy apply to internal use. Hosted model access and weight redistribution have additional terms; this website publishes stored translations, not an inference endpoint. Outputs are not model derivatives under these terms. Preserve required notices if distributing weights.
+The Ollama package includes the February 2024 terms. Google lists TranslateGemma in its April 2026 terms. Review Google’s terms and prohibited use policy before deployment. Hosted access and weight redistribution have additional conditions. Preserve the package notices if distributing weights.
 
 ## Qwen3.5 9B — Q3_K_M
 
 - Source: [upstream](https://huggingface.co/Qwen/Qwen3.5-9B)
 - Licence: Apache-2.0
 - Included in: separate-inference-server
-- Reviewed: 2026-09-14
-- [apache-2-0](LICENSES/apache-2-0.txt)
+- Reviewed: 2026-12-31
+- [qwen35-apache-2-0](LICENSES/qwen35-apache-2-0.txt)
 
 Apache 2.0: internal inference is permitted. If weights or derivatives are redistributed, provide the licence, preserve applicable notices and identify modifications. No model weights are included in MunichBrief releases. Academic citations are separate from licence conditions.
 
@@ -409,8 +413,8 @@ Apache 2.0: internal inference is permitted. If weights or derivatives are redis
 - Source: [upstream](https://huggingface.co/Qwen/Qwen3.5-4B)
 - Licence: Apache-2.0
 - Included in: separate-inference-server
-- Reviewed: 2026-09-14
-- [apache-2-0](LICENSES/apache-2-0.txt)
+- Reviewed: 2026-12-31
+- [qwen35-apache-2-0](LICENSES/qwen35-apache-2-0.txt)
 
 Apache 2.0: internal inference is permitted. If weights or derivatives are redistributed, provide the licence, preserve applicable notices and identify modifications. No model weights are included in MunichBrief releases. Academic citations are separate from licence conditions.
 
@@ -429,17 +433,17 @@ Apache 2.0: internal inference is permitted. If weights or derivatives are redis
 - Source: [upstream](https://huggingface.co/Qwen/Qwen3.5-4B)
 - Licence: Apache-2.0
 - Included in: separate-inference-server
-- Reviewed: 2026-09-14
-- [apache-2-0](LICENSES/apache-2-0.txt)
+- Reviewed: 2026-12-31
+- [qwen35-apache-2-0](LICENSES/qwen35-apache-2-0.txt)
 
 Apache 2.0: internal inference is permitted. If weights or derivatives are redistributed, provide the licence, preserve applicable notices and identify modifications. No model weights are included in MunichBrief releases. Academic citations are separate from licence conditions.
 
-## Ollama — 0.33.3
+## Ollama — 0.40.26
 
-- Source: [upstream](https://github.com/ollama/ollama/tree/v0.33.3)
+- Source: [upstream](https://github.com/ollama/ollama/tree/v0.40.26)
 - Licence: MIT
 - Included in: separate-inference-server
-- Reviewed: 2026-09-14
+- Reviewed: 2026-12-31
 - [ollama-mit](LICENSES/ollama-mit.txt)
 
 Separately installed inference software, not bundled in the MunichBrief image. Model weights have their own licences.
@@ -477,10 +481,10 @@ AI-generated project illustration used in social images. It is not a third-party
 - Source: [upstream](https://geoportal.muenchen.de/geoserver/gsm_wfs/ows?service=WFS&version=1.0.0&request=GetCapabilities)
 - Licence: dl-de/by-2-0
 - Included in: separate-gazetteer
-- Reviewed: 2026-09-14
+- Reviewed: 2026-12-31
 - [dl-de-by-2-0](LICENSES/dl-de-by-2-0.txt)
 
-Place names extracted from street-name and Stadtbezirke WFS, filtered and normalized for an internal lookup. The original geometries and complete source datasets are not redistributed.
+MunichBrief filters and normalizes [street names](https://opendata.muenchen.de/dataset/erlaeuterung_strassennamen) and [district names](https://opendata.muenchen.de/dataset/vablock_stadtbezirke_opendata) for internal lookup under [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0).
 
 ## Landeshauptstadt München – GeodatenService — Stadtbezirke boundary snapshot, 2026-10-03
 

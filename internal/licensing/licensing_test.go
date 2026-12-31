@@ -85,3 +85,35 @@ func TestOfflineNoticeOutputAndWriteFailure(t *testing.T) {
 		t.Fatal("lost output failure")
 	}
 }
+
+func TestModelNoticesPreserveOriginalTerms(t *testing.T) {
+	want := map[string][]string{
+		"qwen3.5:4b":      {"Copyright 2026 Alibaba Cloud"},
+		"qwen3.5:4b-q8_0": {"Copyright 2026 Alibaba Cloud"},
+		"hf.co/mradermacher/LLaMAX3-8B-Alpaca-GGUF:Q4_K_M": {"Copyright (c) 2024 CONE-MT", "META LLAMA 3 COMMUNITY LICENSE AGREEMENT"},
+		"translategemma:4b-it-q8_0":                        {"Last modified: February 21, 2024", "Last modified: April 1, 2026"},
+	}
+	for _, c := range Components() {
+		phrases, ok := want[c.ModelTag]
+		if !ok {
+			continue
+		}
+		var texts strings.Builder
+		for _, id := range c.Notices {
+			n, ok := PublicNotice(id)
+			if !ok {
+				t.Errorf("%s: missing public notice %q", c.ModelTag, id)
+			}
+			texts.WriteString(n.Text)
+		}
+		for _, phrase := range phrases {
+			if !strings.Contains(texts.String(), phrase) {
+				t.Errorf("%s: missing %q", c.ModelTag, phrase)
+			}
+		}
+		delete(want, c.ModelTag)
+	}
+	for tag := range want {
+		t.Errorf("missing model %q", tag)
+	}
+}

@@ -68,3 +68,28 @@ func TestLicenceDownloadsAndHTMXMetadata(t *testing.T) {
 		}
 	}
 }
+
+func TestAboutMunichAttribution(t *testing.T) {
+	s, _ := newContactServer(t)
+	for _, accept := range []string{"text/html", "text/markdown"} {
+		r := httptest.NewRequest("GET", "https://munichbrief.de/en/about", nil)
+		r.Header.Set("Accept", accept)
+		w := httptest.NewRecorder()
+		s.Handler().ServeHTTP(w, r)
+		body := w.Body.String()
+		if w.Code != 200 || !strings.HasPrefix(w.Header().Get("Content-Type"), accept) {
+			t.Fatalf("%s: %d %s", accept, w.Code, w.Header().Get("Content-Type"))
+		}
+		for _, want := range []string{
+			"Landeshauptstadt München – GeodatenService",
+			"https://opendata.muenchen.de/dataset/erlaeuterung_strassennamen",
+			"https://opendata.muenchen.de/dataset/vablock_stadtbezirke_opendata",
+			"https://www.govdata.de/dl-de/by-2-0",
+			s.localization.Text("en", "LicensesDataChanges"),
+		} {
+			if !strings.Contains(body, want) {
+				t.Errorf("%s missing %q", accept, want)
+			}
+		}
+	}
+}

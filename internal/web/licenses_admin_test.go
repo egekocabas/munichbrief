@@ -61,4 +61,11 @@ func TestAdminLicenceBoundaryEscapingAndSelectedOrdering(t *testing.T) {
 	if modelLicenseWarning(models, c.ModelTag) != "Artefact changed" {
 		t.Fatal("changed artefact retained approval")
 	}
+	w := httptest.NewRecorder()
+	s.Handler().ServeHTTP(w, httptest.NewRequest(http.MethodGet, "http://admin.test/admin/licenses", nil))
+	for _, want := range []string{"Artefact changed", models.ModelDigests[c.ModelTag], "Reviewed digest", c.Digest} {
+		if !strings.Contains(w.Body.String(), want) {
+			t.Errorf("changed artefact missing %q", want)
+		}
+	}
 }

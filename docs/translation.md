@@ -25,7 +25,7 @@ Changing the hour, minutes, or AM/PM meaning is rejected.
 
 | Source | Names used | Attribution |
 | --- | --- | --- |
-| Munich GeodatenService | Streets and districts | Landeshauptstadt München, dl-de/by-2.0 |
+| Munich GeodatenService | Streets and districts | Landeshauptstadt München, [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) |
 | GeoNames | Munich-area places | GeoNames, CC BY 4.0 |
 | OpenStreetMap | Roads, places, transit, landmarks | © OpenStreetMap contributors, ODbL 1.0 |
 
