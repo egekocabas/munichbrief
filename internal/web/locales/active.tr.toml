@@ -627,3 +627,18 @@ other = "Diğer filtreleri değiştirdiğinizde seçili şehir bölgesi etkin ka
 
 [MapExcluded]
 other = "Seçili konum filtresinin dışında"
+
+[TurnstileTitle]
+other = "Spam koruması"
+
+[TurnstileConsent]
+other = "Bu form için Cloudflare Turnstile’ın yüklenmesine izin veriyorum."
+
+[TurnstileNotice]
+other = "Onayınızla Cloudflare Turnstile, botları engellemek için IP adresinizi, tarayıcı ve bağlantı bilgilerinizi kontrol eder. Cloudflare bu verileri tespit yöntemlerini geliştirmek için de kullanır ve ABD’de işleyebilir. Gelecekteki kontroller için onayınızı kutunun işaretini kaldırarak geri çekebilirsiniz."
+
+[TurnstileAlternative]
+other = "Onay vermeden veya JavaScript kullanmadan bize e-posta gönderebilirsiniz"
+
+[TurnstileError]
+other = "Doğrulama başarısız oldu veya süresi doldu. Kutuyu yeniden işaretleyin ya da bize e-posta gönderin."

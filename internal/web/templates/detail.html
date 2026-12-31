@@ -1,5 +1,5 @@
 {{define "title"}}{{.Incident.Title}} · MunichBrief{{end}}
-{{define "detail-official-source-link"}}<div class="detail-source"><a class="reader-button" href="{{.Incident.Record.SourceURL}}" target="_blank" rel="noopener noreferrer"><span>{{t .Lang "OpenOfficialPoliceRelease"}}</span>{{template "external-icon" .}}</a>{{if .CorrectionURL}}<a class="reader-correction-link" href="{{.CorrectionURL}}">{{t .Lang "ReportError"}}</a>{{end}}</div>{{end}}
+{{define "detail-official-source-link"}}<div class="detail-source"><a class="reader-button" href="{{.Incident.Record.SourceURL}}" target="_blank" rel="noopener noreferrer"><span>{{t .Lang "OpenOfficialPoliceRelease"}}</span>{{template "external-icon" .}}</a>{{if .CorrectionURL}}<a class="reader-correction-link" hx-boost="false" href="{{.CorrectionURL}}">{{t .Lang "ReportError"}}</a>{{end}}</div>{{end}}
 {{define "content"}}
 <nav class="detail-breadcrumb" aria-label="{{t .Lang "Breadcrumb"}}"><a class="font-bold text-civic no-underline hover:text-civic-dark" href="{{.BackURL}}" data-timeline-back="{{.BackURL}}"><span aria-hidden="true">←</span> {{t .Lang "Back"}}</a></nav>
 

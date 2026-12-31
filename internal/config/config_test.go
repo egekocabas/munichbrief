@@ -282,3 +282,19 @@ func TestContactConfiguration(t *testing.T) {
 		})
 	}
 }
+
+func TestTurnstileKeyPair(t *testing.T) {
+	for _, tc := range []struct {
+		site, secret string
+		valid        bool
+	}{
+		{"", "", true}, {"site", "", false}, {" ", "private", false}, {"site", "private", true},
+	} {
+		t.Setenv("MUNICHBRIEF_TURNSTILE_SITE_KEY", tc.site)
+		t.Setenv("MUNICHBRIEF_TURNSTILE_SECRET_KEY", tc.secret)
+		cfg, err := Load()
+		if (err == nil) != tc.valid || tc.valid && (cfg.TurnstileSiteKey != tc.site || cfg.TurnstileSecretKey != tc.secret) {
+			t.Fatalf("unexpected key pair validation result: %v", err)
+		}
+	}
+}

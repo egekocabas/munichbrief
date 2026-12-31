@@ -68,6 +68,9 @@ var headSupportScript []byte
 //go:embed static/theme.js
 var themeScript []byte
 
+//go:embed static/turnstile.js
+var turnstileScript []byte
+
 //go:embed static/navigation.js
 var navigationScript []byte
 
@@ -148,6 +151,7 @@ type GazetteerRefresher interface {
 // Options controls presentation and access behavior for a Server.
 // PublicHosts identifies requests that must never reach review-only routes.
 type Options struct {
+	Turnstile                              contactservice.Turnstile
 	ContactEnabled                         bool
 	ContactSecret                          string
 	ContactTrustedProxies                  []netip.Prefix

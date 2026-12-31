@@ -37,10 +37,8 @@ func informationPageUpdatedAt(page string) time.Time {
 	switch page {
 	case "about":
 		return time.Date(2026, time.October, 2, 0, 0, 0, 0, time.UTC)
-	case "contact":
-		return time.Date(2026, time.October, 2, 0, 0, 0, 0, time.UTC)
-	case "privacy":
-		return time.Date(2026, time.October, 2, 0, 0, 0, 0, time.UTC)
+	case "contact", "privacy":
+		return time.Date(2026, time.December, 31, 0, 0, 0, 0, time.UTC)
 	case "impressum":
 		return time.Date(2026, time.September, 15, 0, 0, 0, 0, time.UTC)
 	default:
@@ -75,6 +73,9 @@ func (s *Server) legal(w http.ResponseWriter, r *http.Request) {
 	if privacy {
 		for _, key := range []string{"PrivacyController", "PrivacyHosting", "PrivacyCloudflare", "PrivacyPreferences", "PrivacyMonitoring", "PrivacyCorrespondence", "PrivacyRequired", "PrivacyRetention", "PrivacyPost", "PrivacySources", "PrivacySourcePeople", "PrivacyAutomation", "PrivacyRights", "PrivacyObjection"} {
 			data.Sections = append(data.Sections, legalSection{key, key + "Copy"})
+			if key == "PrivacyCloudflare" && s.options.Turnstile.SiteKey != "" {
+				data.Sections = append(data.Sections, legalSection{"TurnstileTitle", "TurnstileNotice"})
+			}
 		}
 	} else {
 		data.Sections = []legalSection{{"ImpressumResponsible", "ImpressumResponsibleCopy"}, {"ImpressumRequests", "ImpressumRequestsCopy"}}
@@ -110,6 +111,9 @@ func writeMarkdownFrontMatterBuilder(w http.ResponseWriter, data legalPage, s *S
 	if data.Privacy {
 		fmt.Fprintf(&b, "## %s\n\n", s.localization.Text(data.Lang, "PrivacyLinks"))
 		b.WriteString(legalProviderMarkdown)
+		if s.options.Turnstile.SiteKey != "" {
+			b.WriteString("\n[Cloudflare Turnstile](https://www.cloudflare.com/turnstile-privacy-policy/)\n")
+		}
 	}
 	fmt.Fprint(w, b.String())
 }

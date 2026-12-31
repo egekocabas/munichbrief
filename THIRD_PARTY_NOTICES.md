@@ -9,7 +9,7 @@ MunichBrief project code uses MIT. Third-party software, fonts, models and data 
 - Source: [upstream](https://github.com/egekocabas/munichbrief)
 - Licence: MIT
 - Included in: repository, binary, container
-- Reviewed: 2026-09-14
+- Reviewed: 2026-12-31
 - [munichbrief-mit](LICENSES/munichbrief-mit.txt)
 
 ## github.com/BurntSushi/toml — v1.6.0

@@ -81,3 +81,25 @@ helm template munichbrief charts/munichbrief \
   > /tmp/munichbrief-rendered.yaml
 ./scripts/check-chart.sh /tmp/munichbrief-rendered.yaml
 ```
+
+## Optional contact form verification
+
+Create a Managed Cloudflare Turnstile widget for the hostnames serving the
+contact form. Keep pre-clearance off. Supply both environment variables through
+the Kubernetes Secret named by `application.existingSecret`.
+
+- `MUNICHBRIEF_TURNSTILE_SITE_KEY` is the public widget key.
+- `MUNICHBRIEF_TURNSTILE_SECRET_KEY` is the private Siteverify key.
+
+Restart the application after changing the Secret. Omitting both keys keeps
+the existing form. A partial pair prevents startup. The saved admin controls
+still govern whether the form is open. No credentials belong in chart values.
+
+The open form loads the widget only after the visitor opts in. Visitors can
+uncheck the box to stop verification or use the email link without JavaScript.
+The application verifies the token, request hostname and `contact` action
+before saving. Verification failures preserve the draft and require another
+check. See [Cloudflare's testing guide](https://developers.cloudflare.com/turnstile/troubleshooting/testing/).
+Dummy keys exercise the widget, but their fixed hostname and missing action
+will fail the server checks. Use a separate hostname-restricted widget for a
+full staging test.

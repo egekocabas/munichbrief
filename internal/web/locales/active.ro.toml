@@ -890,3 +890,18 @@ other = "Districtul selectat rămâne activ când schimbi alte filtre. Introduce
 
 [MapExcluded]
 other = "În afara filtrului de locație selectat"
+
+[TurnstileTitle]
+other = "Protecție antispam"
+
+[TurnstileConsent]
+other = "Sunt de acord să încarc Cloudflare Turnstile pentru acest formular."
+
+[TurnstileNotice]
+other = "Cu acordul tău, Cloudflare Turnstile verifică adresa IP și date despre browser și conexiune pentru a bloca roboții. Cloudflare folosește aceste date și pentru a îmbunătăți detectarea și le poate prelucra în SUA. Debifează căsuța pentru a retrage acordul pentru verificările viitoare."
+
+[TurnstileAlternative]
+other = "Fără acord sau fără JavaScript, scrie-ne la"
+
+[TurnstileError]
+other = "Verificarea a eșuat sau a expirat. Bifează din nou căsuța sau trimite-ne un e-mail."

@@ -842,6 +842,12 @@ html[data-theme="dark"]:has(.reader) {
  .contact-form label { display:block; font-weight:600; margin-bottom:.5rem; }
  .contact-form input:not([type=hidden]), .contact-form select, .contact-form textarea { width:100%; min-width:0; border:1px solid var(--color-rule); border-radius:.5rem; padding:.75rem; background:var(--color-paper); color:var(--color-ink); }
  .contact-form textarea { resize:vertical; }
+ .contact-form fieldset { min-width:0; }
+ .contact-form :disabled:is(button, input, textarea, select) { opacity:.6; cursor:not-allowed; }
+ .turnstile-panel { padding:1rem; border:1px solid var(--color-rule); border-radius:.75rem; background:var(--color-newsprint); overflow-wrap:anywhere; }
+ .contact-form .turnstile-choice { display:flex; gap:.625rem; align-items:flex-start; margin:1rem 0; cursor:pointer; }
+ .contact-form .turnstile-choice input[type=checkbox] { width:1.2rem; height:1.2rem; flex:none; margin-top:.125rem; padding:0; accent-color:var(--color-civic); }
+ #turnstile-widget:not(:empty) { margin-bottom:.75rem; }
  .contact-form :focus-visible { outline:2px solid var(--color-civic); outline-offset:3px; }
  .legal-copy { overflow-wrap:anywhere; }
  .contact-message { white-space:pre-wrap; overflow-wrap:anywhere; }

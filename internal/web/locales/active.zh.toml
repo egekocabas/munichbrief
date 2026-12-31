@@ -627,3 +627,18 @@ other = "修改其他筛选条件时，所选行政区仍然有效。输入具�
 
 [MapExcluded]
 other = "不在所选地点筛选范围内"
+
+[TurnstileTitle]
+other = "防止垃圾信息"
+
+[TurnstileConsent]
+other = "我同意为此表单加载 Cloudflare Turnstile。"
+
+[TurnstileNotice]
+other = "经您同意，Cloudflare Turnstile 会检查您的 IP 地址、浏览器和连接信息，以拦截机器人。Cloudflare 也会使用这些数据改进检测，并可能在美国处理数据。取消勾选即可撤回对后续检查的同意。"
+
+[TurnstileAlternative]
+other = "如果您不同意或未启用 JavaScript，请发送邮件至"
+
+[TurnstileError]
+other = "验证失败或已过期。请重新勾选或通过电子邮件联系我们。"

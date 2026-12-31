@@ -63,6 +63,14 @@ func (s *Server) internalError(response http.ResponseWriter, request *http.Reque
 	http.Error(response, "internal server error", http.StatusInternalServerError)
 }
 
+func contentSecurityPolicy(turnstile bool) string {
+	scripts := "script-src 'self';"
+	if turnstile {
+		scripts = "script-src 'self' https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com;"
+	}
+	return "default-src 'self'; " + scripts + " style-src 'self'; img-src 'self' data:; base-uri 'none'; frame-ancestors 'none'; form-action 'self'"
+}
+
 func (s *Server) requestLogger(next http.Handler) http.Handler {
 	return http.HandlerFunc(func(response http.ResponseWriter, request *http.Request) {
 		startedAt := time.Now()
@@ -76,7 +84,7 @@ func (s *Server) requestLogger(next http.Handler) http.Handler {
 		}
 		response.Header().Set("X-Request-ID", requestID)
 		response.Header().Set("X-Correlation-ID", correlationID)
-		response.Header().Set("Content-Security-Policy", "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; frame-ancestors 'none'; form-action 'self'")
+		response.Header().Set("Content-Security-Policy", contentSecurityPolicy(false))
 		response.Header().Set("Referrer-Policy", "same-origin")
 		response.Header().Set("X-Frame-Options", "DENY")
 		recorder := &statusRecorder{ResponseWriter: response, status: http.StatusOK}
