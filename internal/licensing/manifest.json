@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-10-13",
+  "reviewed_at": "2026-12-31",
   "components": [
     {
       "id": "munichbrief",
@@ -142,7 +142,7 @@
     {
       "id": "go-5",
       "name": "golang.org/x/net",
-      "version": "v0.61.0",
+      "version": "v0.64.0",
       "source": "https://golang.org/x/net",
       "license": "BSD-3-Clause",
       "notices": [
@@ -156,7 +156,7 @@
       ],
       "public": true,
       "conditions": "Preserve bundled copyright, licence and third-party notices when redistributing. See the full notices for file-specific terms.",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-12-31",
       "review_status": "reviewed",
       "module": "golang.org/x/net",
       "files": []
@@ -164,7 +164,7 @@
     {
       "id": "go-6",
       "name": "golang.org/x/text",
-      "version": "v0.43.0",
+      "version": "v0.44.0",
       "source": "https://golang.org/x/text",
       "license": "BSD-3-Clause",
       "notices": [
@@ -178,7 +178,7 @@
       ],
       "public": true,
       "conditions": "Preserve bundled copyright, licence and third-party notices when redistributing. See the full notices for file-specific terms.",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-12-31",
       "review_status": "reviewed",
       "module": "golang.org/x/text",
       "files": []
@@ -312,7 +312,7 @@
     {
       "id": "go-13",
       "name": "golang.org/x/sys",
-      "version": "v0.49.0",
+      "version": "v0.50.0",
       "source": "https://golang.org/x/sys",
       "license": "BSD-3-Clause",
       "notices": [
@@ -326,7 +326,7 @@
       ],
       "public": true,
       "conditions": "Preserve bundled copyright, licence and third-party notices when redistributing. See the full notices for file-specific terms.",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-12-31",
       "review_status": "reviewed",
       "module": "golang.org/x/sys",
       "files": []
@@ -400,7 +400,7 @@
     {
       "id": "go-runtime",
       "name": "Go runtime and standard library",
-      "version": "go1.26.9 / container go1.27.2",
+      "version": "go1.26.12 / container go1.27.2",
       "source": "https://go.dev",
       "license": "BSD-3-Clause",
       "notices": [
@@ -414,7 +414,7 @@
       ],
       "public": true,
       "conditions": "Runtime notices are included for compiled Go code. Build verification checks the actual container toolchain licence. Includes the standard library’s vendored golang.org/x packages under the Go BSD licence and patent grant. Compiler-only dependencies and optional BoringCrypto are not linked into the supported CGO-disabled builds.",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-12-31",
       "review_status": "reviewed",
       "files": []
     },
@@ -445,7 +445,7 @@
     {
       "id": "tailwindcss",
       "name": "tailwindcss",
-      "version": "4.3.3",
+      "version": "4.3.4",
       "source": "https://www.npmjs.com/package/tailwindcss",
       "license": "MIT",
       "notices": [
@@ -459,7 +459,7 @@
       ],
       "public": true,
       "conditions": "",
-      "reviewed_at": "2026-09-14",
+      "reviewed_at": "2026-12-31",
       "review_status": "reviewed",
       "npm": "tailwindcss",
       "files": [
@@ -469,7 +469,7 @@
     {
       "id": "tailwindcss-cli",
       "name": "@tailwindcss/cli",
-      "version": "4.3.3",
+      "version": "4.3.4",
       "source": "https://www.npmjs.com/package/@tailwindcss/cli",
       "license": "MIT",
       "notices": [
@@ -481,7 +481,7 @@
       ],
       "public": false,
       "conditions": "",
-      "reviewed_at": "2026-09-14",
+      "reviewed_at": "2026-12-31",
       "review_status": "reviewed",
       "npm": "@tailwindcss/cli",
       "files": []
@@ -1402,7 +1402,7 @@
       "id": "tailwindcss",
       "file": "LICENSES/tailwindcss.txt",
       "sha256": "60e0b68c0f35c078eef3a5d29419d0b03ff84ec1df9c3f9d6e39a519a5ae7985",
-      "source": "https://www.npmjs.com/package/tailwindcss/v/4.3.3"
+      "source": "https://www.npmjs.com/package/tailwindcss/v/4.3.4"
     },
     {
       "id": "apache-2-0",
@@ -1594,7 +1594,7 @@
       "id": "go-patents",
       "file": "LICENSES/go-patents.txt",
       "sha256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc",
-      "source": "https://go.googlesource.com/text/+/refs/tags/v0.43.0/PATENTS"
+      "source": "https://go.googlesource.com/text/+/refs/tags/v0.44.0/PATENTS"
     },
     {
       "id": "unicode-bidi",
@@ -1658,15 +1658,15 @@
   "source_hashes": {
     "Dockerfile": "5966bcfee34db6aa56ceb0a9563cb921b14cd2a6f8d1a50c56611b845052132e",
     "LICENSE": "ff01c1c270a6924fcd28aeddef170c7e8054876348bab5a43753954cd3c6de16",
-    "go.mod": "4f41234075b934f6e39e418ba38caecb5f6a153bde9761270eef6b7c4227dba2",
-    "go.sum": "68366b30c4aa0e3ddb6ea329b5b9c613c4f54116c6aac6a91f59fda8f7069466",
+    "go.mod": "5cd65e8901ac776c65bee252a6fb9d63c8e77897f27522d17ea25edb63bc2c7e",
+    "go.sum": "3f1fb0dfe5df42643384b2ab0d999eb732863fff9d55b044cc0ff6e2c5c06963",
     "internal/munichmap/districts.json": "bd9f6968ddc821db5ac5954a4f54ef151636fad36a00c871d89b89337ca66a05",
     "internal/munichmap/source/stadtbezirke.geojson.gz": "30486f4019e6f2c181cef2b30a521d8e4914df552ada0f7122ba6cd3b44edffa",
     "internal/web/fonts/NotoSansDevanagari-VF.ttf": "9ce7b04f60e363d8870e5997744cf85cf69d38a4d7d129d364d92a3b14b461d7",
     "internal/web/fonts/NotoSansSC-VF.ttf": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
     "internal/web/fonts/OFL.txt": "d818eb48f072cc724dae53af004fe891cc7806fa6dbf15f3d34cdc5bb488bbd7",
     "internal/web/static/admin.js": "bc3c69b57853a4ee2aea163cf4cb6d0233f44967a475f8be9dc5ce73f02313ee",
-    "internal/web/static/app.css": "c3d71e983eb9ac8e84615e60b55c8b458b6924f279f200fe0fa6c3d888af2db3",
+    "internal/web/static/app.css": "5205b21adcca3656fc64151ca605d6185985165a96fd12bbb2930b02e76f556e",
     "internal/web/static/eu-ai-generated-black-50.svg": "2221b25d14de4040903265f59a637487644f388e5bc1b7b23eea1173e2ec45ee",
     "internal/web/static/eu-ai-generated-black.png": "b1022b39381862f4803d55e1c2e0998805e9dc0a2f75db2911bbaa7daf37233e",
     "internal/web/static/eu-ai-generated-black.svg": "37ae30c96051a7e3c7b2366213359078b3900a021fad702ac17f7802c0ef4ccb",
@@ -1683,9 +1683,9 @@
     "internal/web/static/social-brand.png": "b7eff4f3853d9c324236cfaa16bbd0b32333207c1552c1f324450014733a1960",
     "internal/web/static/social-brand.svg": "3f861b7ad462f05cb4e124da53ab486479e25bdf6ea679d392eb4f7812cb4c48",
     "internal/web/static/theme.js": "d67879f8af292d69e13930f2049305c6334775498fdd9819bff6a6f561731500",
-    "package-lock.json": "3cd65b44d96c5265a6a670f18b032c043b8befec3b36453720938e85b9494633",
-    "package.json": "e63bc2484cbefc05135aebc09fec7864851eb05884dd6f36d50c116c4667f6ce"
+    "package-lock.json": "41d3a84c065cf87a32461a65af9ce5ede069b5c2bac34b9bd03a42923dc5218a",
+    "package.json": "aedd1bdd5c73ddc9b922087aed29a795b0883bf09f59448b95fbaf2d54ffc616"
   },
   "container_zoneinfo_sha256": "6b37efcb8709704f10de698641e648c116aba346744eaf7344371af1bbb69353",
-  "credits_updated_at": "2026-10-13"
+  "credits_updated_at": "2026-12-31"
 }

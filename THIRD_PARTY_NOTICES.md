@@ -66,23 +66,23 @@ Preserve bundled copyright, licence and third-party notices when redistributing.
 
 Preserve bundled copyright, licence and third-party notices when redistributing. See the full notices for file-specific terms.
 
-## golang.org/x/net — v0.61.0
+## golang.org/x/net — v0.64.0
 
 - Source: [upstream](https://golang.org/x/net)
 - Licence: BSD-3-Clause
 - Included in: binary, container
-- Reviewed: 2026-10-13
+- Reviewed: 2026-12-31
 - [go-4-0](LICENSES/go-4-0.txt)
 - [go-patents](LICENSES/go-patents.txt)
 
 Preserve bundled copyright, licence and third-party notices when redistributing. See the full notices for file-specific terms.
 
-## golang.org/x/text — v0.43.0
+## golang.org/x/text — v0.44.0
 
 - Source: [upstream](https://golang.org/x/text)
 - Licence: BSD-3-Clause
 - Included in: binary, container
-- Reviewed: 2026-10-13
+- Reviewed: 2026-12-31
 - [go-4-0](LICENSES/go-4-0.txt)
 - [go-patents](LICENSES/go-patents.txt)
 
@@ -150,12 +150,12 @@ Preserve bundled copyright, licence and third-party notices when redistributing.
 
 Preserve bundled copyright, licence and third-party notices when redistributing. See the full notices for file-specific terms.
 
-## golang.org/x/sys — v0.49.0
+## golang.org/x/sys — v0.50.0
 
 - Source: [upstream](https://golang.org/x/sys)
 - Licence: BSD-3-Clause
 - Included in: binary, container
-- Reviewed: 2026-10-13
+- Reviewed: 2026-12-31
 - [go-4-0](LICENSES/go-4-0.txt)
 - [go-patents](LICENSES/go-patents.txt)
 
@@ -194,12 +194,12 @@ Preserve bundled copyright, licence and third-party notices when redistributing.
 
 Preserve bundled copyright, licence and third-party notices when redistributing. See the full notices for file-specific terms.
 
-## Go runtime and standard library — go1.26.9 / container go1.27.2
+## Go runtime and standard library — go1.26.12 / container go1.27.2
 
 - Source: [upstream](https://go.dev)
 - Licence: BSD-3-Clause
 - Included in: binary, container
-- Reviewed: 2026-10-13
+- Reviewed: 2026-12-31
 - [go-4-0](LICENSES/go-4-0.txt)
 - [go-patents](LICENSES/go-patents.txt)
 
@@ -213,20 +213,20 @@ Runtime notices are included for compiled Go code. Build verification checks the
 - Reviewed: 2026-09-28
 - [htmx-org](LICENSES/htmx-org.txt)
 
-## tailwindcss — 4.3.3
+## tailwindcss — 4.3.4
 
 - Source: [upstream](https://www.npmjs.com/package/tailwindcss)
 - Licence: MIT
 - Included in: browser, binary, container
-- Reviewed: 2026-09-14
+- Reviewed: 2026-12-31
 - [tailwindcss](LICENSES/tailwindcss.txt)
 
-## @tailwindcss/cli — 4.3.3
+## @tailwindcss/cli — 4.3.4
 
 - Source: [upstream](https://www.npmjs.com/package/@tailwindcss/cli)
 - Licence: MIT
 - Included in: development
-- Reviewed: 2026-09-14
+- Reviewed: 2026-12-31
 - [tailwindcss](LICENSES/tailwindcss.txt)
 
 ## Noto Sans SC — sha256:a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da
