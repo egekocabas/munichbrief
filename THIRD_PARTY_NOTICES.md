@@ -35,12 +35,12 @@ Preserve bundled copyright, licence and third-party notices when redistributing.
 
 Preserve bundled copyright, licence and third-party notices when redistributing. See the full notices for file-specific terms. Includes bidirectional reference-code ports; associated Go and Unicode reference-code attribution is bundled.
 
-## github.com/nicksnyder/go-i18n/v2 — v2.6.1
+## github.com/nicksnyder/go-i18n/v2 — v2.7.0
 
 - Source: [upstream](https://github.com/nicksnyder/go-i18n/v2)
 - Licence: MIT
 - Included in: binary, container
-- Reviewed: 2026-09-14
+- Reviewed: 2026-12-31
 - [go-2-0](LICENSES/go-2-0.txt)
 
 Preserve bundled copyright, licence and third-party notices when redistributing. See the full notices for file-specific terms.
@@ -55,12 +55,12 @@ Preserve bundled copyright, licence and third-party notices when redistributing.
 
 Preserve bundled copyright, licence and third-party notices when redistributing. See the full notices for file-specific terms.
 
-## golang.org/x/image — v0.47.0
+## golang.org/x/image — v0.48.0
 
 - Source: [upstream](https://golang.org/x/image)
 - Licence: BSD-3-Clause
 - Included in: binary, container
-- Reviewed: 2026-10-13
+- Reviewed: 2026-12-31
 - [go-4-0](LICENSES/go-4-0.txt)
 - [go-patents](LICENSES/go-patents.txt)
 
@@ -88,24 +88,24 @@ Preserve bundled copyright, licence and third-party notices when redistributing.
 
 Preserve bundled copyright, licence and third-party notices when redistributing. See the full notices for file-specific terms.
 
-## modernc.org/sqlite — v1.60.1
+## modernc.org/sqlite — v1.62.0
 
 - Source: [upstream](https://modernc.org/sqlite)
 - Licence: BSD-3-Clause AND blessing AND MIT
 - Included in: binary, container
-- Reviewed: 2026-10-13
+- Reviewed: 2026-12-31
 - [go-7-0](LICENSES/go-7-0.txt)
 - [go-7-1](LICENSES/go-7-1.txt)
 - [go-7-2](LICENSES/go-7-2.txt)
 
 Preserve bundled copyright, licence and third-party notices when redistributing. See the full notices for file-specific terms.
 
-## github.com/dustin/go-humanize — v1.0.1
+## github.com/dustin/go-humanize — v1.1.0
 
 - Source: [upstream](https://github.com/dustin/go-humanize)
 - Licence: MIT
 - Included in: binary, container
-- Reviewed: 2026-09-14
+- Reviewed: 2026-12-31
 - [go-8-0](LICENSES/go-8-0.txt)
 
 Preserve bundled copyright, licence and third-party notices when redistributing. See the full notices for file-specific terms.
@@ -130,12 +130,12 @@ Preserve bundled copyright, licence and third-party notices when redistributing.
 
 Preserve bundled copyright, licence and third-party notices when redistributing. See the full notices for file-specific terms.
 
-## github.com/ncruces/go-strftime — v1.0.0
+## github.com/ncruces/go-strftime — v1.1.0
 
 - Source: [upstream](https://github.com/ncruces/go-strftime)
 - Licence: MIT
 - Included in: development
-- Reviewed: 2026-09-14
+- Reviewed: 2026-12-31
 - [go-11-0](LICENSES/go-11-0.txt)
 
 Preserve bundled copyright, licence and third-party notices when redistributing. See the full notices for file-specific terms.
@@ -161,12 +161,12 @@ Preserve bundled copyright, licence and third-party notices when redistributing.
 
 Preserve bundled copyright, licence and third-party notices when redistributing. See the full notices for file-specific terms.
 
-## modernc.org/libc — v1.77.1
+## modernc.org/libc — v1.80.1
 
 - Source: [upstream](https://modernc.org/libc)
 - Licence: BSD-3-Clause AND LicenseRef-libc-third-party
 - Included in: binary, container
-- Reviewed: 2026-10-13
+- Reviewed: 2026-12-31
 - [go-14-0](LICENSES/go-14-0.txt)
 - [go-14-1](LICENSES/go-14-1.txt)
 
@@ -249,12 +249,12 @@ Unmodified embedded fonts used to render social cards. Font licences do not auto
 
 Unmodified embedded fonts used to render social cards. Font licences do not automatically apply to the rendered images.
 
-## Go fonts — v0.47.0
+## Go fonts — v0.48.0
 
 - Source: [upstream](https://go.dev/blog/go-fonts)
 - Licence: BSD-3-Clause
 - Included in: binary, container
-- Reviewed: 2026-10-13
+- Reviewed: 2026-12-31
 - [go-4-0](LICENSES/go-4-0.txt)
 - [go-fonts](LICENSES/go-fonts.txt)
 
