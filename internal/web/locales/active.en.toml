@@ -1034,3 +1034,18 @@ other = "The selected district stays active when you change other filters. Enter
 
 [MapExcluded]
 other = "Outside the selected location filter"
+
+[TurnstileTitle]
+other = "Spam protection"
+
+[TurnstileConsent]
+other = "I agree to load Cloudflare Turnstile for this form."
+
+[TurnstileNotice]
+other = "With your consent, Cloudflare Turnstile checks your IP address and browser and connection signals to block bots. Cloudflare also uses these signals to improve detection and may process them in the US. Uncheck the box to withdraw consent for future checks."
+
+[TurnstileAlternative]
+other = "Without consent or JavaScript, email us at"
+
+[TurnstileError]
+other = "Verification failed or expired. Check the box again to retry or contact us by email."

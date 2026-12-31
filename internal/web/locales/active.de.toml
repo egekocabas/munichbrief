@@ -1034,3 +1034,18 @@ other = "Der gewählte Stadtbezirk bleibt aktiv, wenn Sie andere Filter ändern.
 
 [MapExcluded]
 other = "Außerhalb des gewählten Ortsfilters"
+
+[TurnstileTitle]
+other = "Spamschutz"
+
+[TurnstileConsent]
+other = "Ich willige ein, Cloudflare Turnstile für dieses Formular zu laden."
+
+[TurnstileNotice]
+other = "Mit Ihrer Einwilligung prüft Cloudflare Turnstile Ihre IP-Adresse sowie Browser- und Verbindungsmerkmale, um Bots abzuwehren. Cloudflare nutzt diese Daten auch zur Verbesserung der Erkennung und kann sie in den USA verarbeiten. Entfernen Sie das Häkchen, um Ihre Einwilligung für künftige Prüfungen zu widerrufen."
+
+[TurnstileAlternative]
+other = "Ohne Einwilligung oder JavaScript erreichen Sie uns unter"
+
+[TurnstileError]
+other = "Prüfung fehlgeschlagen oder abgelaufen. Setzen Sie das Häkchen erneut oder schreiben Sie uns eine E-Mail."

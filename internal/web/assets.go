@@ -38,6 +38,7 @@ func embeddedStaticAssets() []staticAsset {
 		{name: "htmx.min.js", contentType: "text/javascript; charset=utf-8", content: htmxScript},
 		{name: "head-support.js", contentType: "text/javascript; charset=utf-8", content: headSupportScript},
 		{name: "theme.js", contentType: "text/javascript; charset=utf-8", content: themeScript},
+		{name: "turnstile.js", contentType: "text/javascript; charset=utf-8", content: turnstileScript},
 		{name: "navigation.js", contentType: "text/javascript; charset=utf-8", content: navigationScript},
 		{name: "admin.js", contentType: "text/javascript; charset=utf-8", content: adminScript},
 		{name: "favicon.svg", contentType: "image/svg+xml", content: favicon},

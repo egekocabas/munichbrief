@@ -553,6 +553,7 @@ func (s *Server) groupByDay(incidents []store.IncidentRecord, language string) [
 }
 
 type basePage struct {
+	TurnstileSiteKey                    string
 	Lang                                string
 	LanguageTag                         string
 	CanonicalLanguageCode               string

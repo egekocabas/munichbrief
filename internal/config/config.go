@@ -42,6 +42,7 @@ type Config struct {
 	// determine receipt and sending when protected admin and a secret exist.
 	ContactEnabled                         bool
 	ContactSecret, SMTP2GOAPIKey           string
+	TurnstileSiteKey, TurnstileSecretKey   string
 	ContactTrustedProxies                  []netip.Prefix
 	ContactDailyLimit, ContactMonthlyLimit int
 	Address                                string
@@ -97,6 +98,11 @@ func Load() (Config, error) {
 	}
 	cfg.ContactSecret = os.Getenv("MUNICHBRIEF_CONTACT_SECRET")
 	cfg.SMTP2GOAPIKey = os.Getenv("MUNICHBRIEF_SMTP2GO_API_KEY")
+	cfg.TurnstileSiteKey = strings.TrimSpace(os.Getenv("MUNICHBRIEF_TURNSTILE_SITE_KEY"))
+	cfg.TurnstileSecretKey = strings.TrimSpace(os.Getenv("MUNICHBRIEF_TURNSTILE_SECRET_KEY"))
+	if (cfg.TurnstileSiteKey == "") != (cfg.TurnstileSecretKey == "") {
+		return Config{}, errors.New("configure both Turnstile site and secret keys or neither")
+	}
 	cfg.ContactDailyLimit, cfg.ContactMonthlyLimit = 20, 300
 	var contactErr error
 	if raw := os.Getenv("MUNICHBRIEF_CONTACT_ENABLED"); raw != "" {

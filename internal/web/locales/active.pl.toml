@@ -627,3 +627,18 @@ other = "Wybrana dzielnica pozostaje aktywna po zmianie innych filtrów. Wpisani
 
 [MapExcluded]
 other = "Poza wybranym filtrem lokalizacji"
+
+[TurnstileTitle]
+other = "Ochrona przed spamem"
+
+[TurnstileConsent]
+other = "Zgadzam się na załadowanie Cloudflare Turnstile dla tego formularza."
+
+[TurnstileNotice]
+other = "Za Twoją zgodą Cloudflare Turnstile sprawdza Twój adres IP oraz dane przeglądarki i połączenia, aby blokować boty. Cloudflare używa tych danych również do ulepszania wykrywania i może je przetwarzać w USA. Odznacz pole, aby wycofać zgodę na kolejne weryfikacje."
+
+[TurnstileAlternative]
+other = "Bez zgody lub bez JavaScriptu napisz do nas na adres"
+
+[TurnstileError]
+other = "Weryfikacja nie powiodła się lub wygasła. Zaznacz pole ponownie lub wyślij nam e-mail."

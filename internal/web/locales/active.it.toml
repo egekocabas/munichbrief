@@ -627,3 +627,18 @@ other = "Il distretto selezionato resta attivo quando cambi gli altri filtri. In
 
 [MapExcluded]
 other = "Fuori dal filtro di località selezionato"
+
+[TurnstileTitle]
+other = "Protezione antispam"
+
+[TurnstileConsent]
+other = "Acconsento a caricare Cloudflare Turnstile per questo modulo."
+
+[TurnstileNotice]
+other = "Con il tuo consenso, Cloudflare Turnstile verifica il tuo indirizzo IP e i dati del browser e della connessione per bloccare i bot. Cloudflare usa questi dati anche per migliorare il rilevamento e può elaborarli negli Stati Uniti. Deseleziona la casella per revocare il consenso alle verifiche future."
+
+[TurnstileAlternative]
+other = "Senza consenso o senza JavaScript, scrivici a"
+
+[TurnstileError]
+other = "Verifica non riuscita o scaduta. Seleziona di nuovo la casella o inviaci un’email."

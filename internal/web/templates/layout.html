@@ -49,7 +49,7 @@
   <script defer src="{{assetURL "htmx.min.js"}}"></script>
   <script defer src="{{assetURL "head-support.js"}}"></script>
 </head>
-<body hx-boost="true" hx-ext="head-support" hx-history="false" hx-indicator="#navigation-progress" class="reader flex min-h-screen flex-col text-ink antialiased">
+<body hx-boost="{{if .TurnstileSiteKey}}false{{else}}true{{end}}" hx-ext="head-support" hx-history="false" hx-indicator="#navigation-progress" class="reader flex min-h-screen flex-col text-ink antialiased">
   <div id="navigation-progress" class="htmx-progress fixed inset-x-0 top-0 z-50 h-0.5 bg-civic" aria-hidden="true"></div>
   <a class="sr-only z-50 rounded-sm bg-paper px-4 py-2 font-bold text-civic focus:not-sr-only focus:fixed focus:left-4 focus:top-4" href="#content">{{t .Lang "SkipToContent"}}</a>
   {{/* Shared reader navigation and language switcher. */}}
@@ -94,7 +94,7 @@
     <div class="page-shell py-6 text-center text-xs leading-relaxed text-muted">
       <p>{{t .Lang "Footer"}}</p>
       <div class="reader-footer-links"><a href="{{.AboutURL}}">{{t .Lang "About"}}</a>
- <a href="/{{.Lang}}/contact">{{t .Lang "ContactHeading"}}</a>
+ <a hx-boost="false" href="/{{.Lang}}/contact">{{t .Lang "ContactHeading"}}</a>
  <a href="/{{.Lang}}/privacy">{{t .Lang "PrivacyTitle"}}</a>
  <a href="/{{.Lang}}/impressum">{{t .Lang "ImpressumTitle"}}</a>
  <a href="/{{.Lang}}/licenses">{{t .Lang "LicensesTitle"}}</a>

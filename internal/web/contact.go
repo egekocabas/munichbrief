@@ -257,6 +257,10 @@ func (s *Server) renderContact(w http.ResponseWriter, r *http.Request, data cont
 		fmt.Fprintf(w, "[%s](/%s/contact#contact-form) · [%s](/%s/privacy) · [%s](/%s/impressum)\n", s.localization.Text(language, "ContactForm"), language, s.localization.Text(language, "PrivacyTitle"), language, s.localization.Text(language, "ImpressumTitle"), language)
 		return
 	}
+	if data.Enabled && s.options.Turnstile.SiteKey != "" {
+		data.TurnstileSiteKey = s.options.Turnstile.SiteKey
+		w.Header().Set("Content-Security-Policy", contentSecurityPolicy(true))
+	}
 	s.prepareHTML(w, r, base)
 	w.Header().Set("Cache-Control", "private, no-store")
 	w.WriteHeader(status)
@@ -326,6 +330,21 @@ func (s *Server) submitContact(w http.ResponseWriter, r *http.Request) {
 		if err := message.Validate(); err != nil {
 			data.Errors = map[string]string{"message": "ContactMessageInvalid"}
 			invalid(http.StatusBadRequest, "ContactInvalid")
+			return
+		}
+	}
+	if s.options.Turnstile.SiteKey != "" {
+		if r.PostForm.Get("turnstile-consent") != "yes" {
+			invalid(http.StatusForbidden, "TurnstileError")
+			return
+		}
+		verified, err := s.options.Turnstile.Verify(r.Context(), r.PostForm.Get("cf-turnstile-response"), requestHostname(r))
+		if err != nil {
+			invalid(http.StatusServiceUnavailable, "TurnstileError")
+			return
+		}
+		if !verified {
+			invalid(http.StatusForbidden, "TurnstileError")
 			return
 		}
 	}

@@ -627,3 +627,18 @@ other = "L’arrondissement sélectionné reste actif lorsque vous modifiez d’
 
 [MapExcluded]
 other = "Hors du filtre de lieu sélectionné"
+
+[TurnstileTitle]
+other = "Protection contre les spams"
+
+[TurnstileConsent]
+other = "J’accepte de charger Cloudflare Turnstile pour ce formulaire."
+
+[TurnstileNotice]
+other = "Avec votre consentement, Cloudflare Turnstile vérifie votre adresse IP et les caractéristiques du navigateur et de la connexion pour bloquer les robots. Cloudflare utilise aussi ces données pour améliorer la détection et peut les traiter aux États-Unis. Décochez la case pour retirer votre consentement aux vérifications futures."
+
+[TurnstileAlternative]
+other = "Sans consentement ou sans JavaScript, écrivez-nous à"
+
+[TurnstileError]
+other = "La vérification a échoué ou a expiré. Cochez à nouveau la case ou envoyez-nous un e-mail."

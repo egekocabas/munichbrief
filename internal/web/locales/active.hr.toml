@@ -627,3 +627,18 @@ other = "Odabrana gradska četvrt ostaje aktivna kada mijenjate druge filtre. Un
 
 [MapExcluded]
 other = "Izvan odabranog filtra lokacije"
+
+[TurnstileTitle]
+other = "Zaštita od neželjenih poruka"
+
+[TurnstileConsent]
+other = "Pristajem na učitavanje usluge Cloudflare Turnstile za ovaj obrazac."
+
+[TurnstileNotice]
+other = "Uz vašu privolu Cloudflare Turnstile provjerava vašu IP adresu i podatke o pregledniku i vezi kako bi blokirao botove. Cloudflare te podatke koristi i za poboljšanje otkrivanja botova te ih može obrađivati u SAD-u. Uklonite kvačicu za povlačenje privole za buduće provjere."
+
+[TurnstileAlternative]
+other = "Bez privole ili JavaScripta pišite nam na"
+
+[TurnstileError]
+other = "Provjera nije uspjela ili je istekla. Ponovno označite polje ili nam pošaljite e-poruku."
