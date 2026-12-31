@@ -445,7 +445,7 @@
     {
       "id": "tailwindcss",
       "name": "tailwindcss",
-      "version": "4.3.3",
+      "version": "4.3.4",
       "source": "https://www.npmjs.com/package/tailwindcss",
       "license": "MIT",
       "notices": [
@@ -459,7 +459,7 @@
       ],
       "public": true,
       "conditions": "",
-      "reviewed_at": "2026-09-14",
+      "reviewed_at": "2026-12-31",
       "review_status": "reviewed",
       "npm": "tailwindcss",
       "files": [
@@ -469,7 +469,7 @@
     {
       "id": "tailwindcss-cli",
       "name": "@tailwindcss/cli",
-      "version": "4.3.3",
+      "version": "4.3.4",
       "source": "https://www.npmjs.com/package/@tailwindcss/cli",
       "license": "MIT",
       "notices": [
@@ -481,7 +481,7 @@
       ],
       "public": false,
       "conditions": "",
-      "reviewed_at": "2026-09-14",
+      "reviewed_at": "2026-12-31",
       "review_status": "reviewed",
       "npm": "@tailwindcss/cli",
       "files": []
@@ -1402,7 +1402,7 @@
       "id": "tailwindcss",
       "file": "LICENSES/tailwindcss.txt",
       "sha256": "60e0b68c0f35c078eef3a5d29419d0b03ff84ec1df9c3f9d6e39a519a5ae7985",
-      "source": "https://www.npmjs.com/package/tailwindcss/v/4.3.3"
+      "source": "https://www.npmjs.com/package/tailwindcss/v/4.3.4"
     },
     {
       "id": "apache-2-0",
@@ -1666,7 +1666,7 @@
     "internal/web/fonts/NotoSansSC-VF.ttf": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
     "internal/web/fonts/OFL.txt": "d818eb48f072cc724dae53af004fe891cc7806fa6dbf15f3d34cdc5bb488bbd7",
     "internal/web/static/admin.js": "bc3c69b57853a4ee2aea163cf4cb6d0233f44967a475f8be9dc5ce73f02313ee",
-    "internal/web/static/app.css": "c3d71e983eb9ac8e84615e60b55c8b458b6924f279f200fe0fa6c3d888af2db3",
+    "internal/web/static/app.css": "5205b21adcca3656fc64151ca605d6185985165a96fd12bbb2930b02e76f556e",
     "internal/web/static/eu-ai-generated-black-50.svg": "2221b25d14de4040903265f59a637487644f388e5bc1b7b23eea1173e2ec45ee",
     "internal/web/static/eu-ai-generated-black.png": "b1022b39381862f4803d55e1c2e0998805e9dc0a2f75db2911bbaa7daf37233e",
     "internal/web/static/eu-ai-generated-black.svg": "37ae30c96051a7e3c7b2366213359078b3900a021fad702ac17f7802c0ef4ccb",
@@ -1683,8 +1683,8 @@
     "internal/web/static/social-brand.png": "b7eff4f3853d9c324236cfaa16bbd0b32333207c1552c1f324450014733a1960",
     "internal/web/static/social-brand.svg": "3f861b7ad462f05cb4e124da53ab486479e25bdf6ea679d392eb4f7812cb4c48",
     "internal/web/static/theme.js": "d67879f8af292d69e13930f2049305c6334775498fdd9819bff6a6f561731500",
-    "package-lock.json": "3cd65b44d96c5265a6a670f18b032c043b8befec3b36453720938e85b9494633",
-    "package.json": "e63bc2484cbefc05135aebc09fec7864851eb05884dd6f36d50c116c4667f6ce"
+    "package-lock.json": "41d3a84c065cf87a32461a65af9ce5ede069b5c2bac34b9bd03a42923dc5218a",
+    "package.json": "aedd1bdd5c73ddc9b922087aed29a795b0883bf09f59448b95fbaf2d54ffc616"
   },
   "container_zoneinfo_sha256": "6b37efcb8709704f10de698641e648c116aba346744eaf7344371af1bbb69353",
   "credits_updated_at": "2026-12-31"

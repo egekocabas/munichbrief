@@ -213,20 +213,20 @@ Runtime notices are included for compiled Go code. Build verification checks the
 - Reviewed: 2026-09-28
 - [htmx-org](LICENSES/htmx-org.txt)
 
-## tailwindcss — 4.3.3
+## tailwindcss — 4.3.4
 
 - Source: [upstream](https://www.npmjs.com/package/tailwindcss)
 - Licence: MIT
 - Included in: browser, binary, container
-- Reviewed: 2026-09-14
+- Reviewed: 2026-12-31
 - [tailwindcss](LICENSES/tailwindcss.txt)
 
-## @tailwindcss/cli — 4.3.3
+## @tailwindcss/cli — 4.3.4
 
 - Source: [upstream](https://www.npmjs.com/package/@tailwindcss/cli)
 - Licence: MIT
 - Included in: development
-- Reviewed: 2026-09-14
+- Reviewed: 2026-12-31
 - [tailwindcss](LICENSES/tailwindcss.txt)
 
 ## Noto Sans SC — sha256:a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da
